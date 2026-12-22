@@ -7,7 +7,7 @@ This repository holds the installers and the update feed. The app's source is pr
 
 ## Download
 
-**[Download Rookery 0.2.0 for Windows](https://github.com/m17h/rookery-releases/releases/download/v0.2.0/Rookery-Setup-0.2.0-x64.exe)**
+**[Download Rookery 0.2.1 for Windows](https://github.com/m17h/rookery-releases/releases/download/v0.2.1/Rookery-Setup-0.2.1-x64.exe)**
 (129 MB)
 
 All versions are under [Releases](https://github.com/m17h/rookery-releases/releases).
