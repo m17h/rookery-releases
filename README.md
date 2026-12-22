@@ -1,13 +1,14 @@
 # Rookery
 
-A desktop chess app for Windows. Play bots of any strength, play a friend on your network or online,
-take lessons, solve puzzles and go over your games, on a 2D or 3D board.
+A desktop chess app for Windows. Play bots of any strength, play a friend on your network, practice
+with suggested moves that say why they are good, take lessons, solve puzzles and go over your games, on
+a 2D or 3D board. Online play is coming soon.
 
 This repository holds the installers and the update feed. The app's source is private.
 
 ## Download
 
-**[Download Rookery 0.2.1 for Windows](https://github.com/m17h/rookery-releases/releases/download/v0.2.1/Rookery-Setup-0.2.1-x64.exe)**
+**[Download Rookery 0.3.0 for Windows](https://github.com/m17h/rookery-releases/releases/download/v0.3.0/Rookery-Setup-0.3.0-x64.exe)**
 (129 MB)
 
 All versions are under [Releases](https://github.com/m17h/rookery-releases/releases).
